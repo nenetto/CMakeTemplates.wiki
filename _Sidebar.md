@@ -15,7 +15,7 @@
   - [x] [Create SuperBuild](https://github.com/nenetto/CMakeTemplates/wiki/Create-SuperBuild)
   - [x] [Create Executable](https://github.com/nenetto/CMakeTemplates/wiki/Create-Executable)
   - [x] [Create Library](https://github.com/nenetto/CMakeTemplates/wiki/Create-Library)
-  - [ ] [Add documentation to my project using Doxygen](https://github.com/nenetto/CMakeTemplates/wiki/Add-documentation)
+  - [x] [Add documentation to my project using Doxygen](https://github.com/nenetto/CMakeTemplates/wiki/Add-documentation)
 - [ ] **More tasks**
   - [ ] [Adding external projects](https://github.com/nenetto/CMakeTemplates/wiki/Adding-external-projects)
   - [ ] [Creating FindProject.cmake file for external projects](https://github.com/nenetto/CMakeTemplates/wiki/Creating-Find)
