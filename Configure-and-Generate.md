@@ -14,6 +14,7 @@ The normal way of work with a CMake-based project consist on Configure and Gener
 - [x] Write the Binary code directory where you want to generate your project for compilation on the second line
 - [x] Click on Configure button
   - [x] Sometimes, CMake ask you to create a new folder for Binary, this happens if you did not create it first
+
 ![CMake Window](https://github.com/nenetto/CMakeTemplates/blob/master/Documentation/CMakeUse/2.jpg)
 - [x] Select the IDE/Platform that you will use for compilation, for example VS2013
 ![CMake Window](https://github.com/nenetto/CMakeTemplates/blob/master/Documentation/CMakeUse/4.jpg)
