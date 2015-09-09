@@ -1,3 +1,12 @@
+#CMakeTemplate
+- [x] [Structure](#Structure)
+  - [ ] SuperBuild CMakeLists.txt
+  - [ ] CMakeProject
+    - [ ] Executable CMakeLists.txt
+    - [ ] Library CMakeLists.txt
+- [ ] CMakeAll
+
+## Structure
 The CMakeTemplates repository contain two folders: 
 
 - CMakeTemplates
