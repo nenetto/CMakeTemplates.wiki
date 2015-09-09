@@ -13,12 +13,12 @@
 
 
 ##Tutorial
-- [ ] Introduction
+- [ ] **Introduction**
   - [ ] Create Executable
   - [ ] Create Library
   - [ ] Create SuperBuild
   - [ ] Add documentation to my project using [Doxygen](www.doxygen.org)
-- [ ] More tasks
+- [ ] **More tasks**
   - [ ] Adding external projects
   - [ ] Creating FindProject.cmake file for external projects
   - [ ] Create and use a **patch** for an external repository
