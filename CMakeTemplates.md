@@ -26,4 +26,4 @@ For more information about how to use this tool, please go to [Tutorial](https:/
 #### Executable CMakeLists.txt
 #### Library CMakeLists.txt
 
-## CMakeAll bt @auneri
+## CMakeAll bt [@auneri](https://github.com/auneri)
