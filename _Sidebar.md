@@ -5,10 +5,10 @@
 - [x] [Configure and Generate](https://github.com/nenetto/CMakeTemplates/wiki/Configure-and-Generate)
 - [ ] [Compile](https://github.com/nenetto/CMakeTemplates/wiki/Compile)
 - [ ] [CMakeTemplates](https://github.com/nenetto/CMakeTemplates/wiki/CMakeTemplates)
-  - [x] Structure
-    - [x] SuperBuildTemplate
-    - [x] CMakeProject
-  - [x] CMakeAll
+  - [x] [Structure](https://github.com/nenetto/CMakeTemplates/wiki/CMakeTemplates)
+    - [x] [SuperBuildTemplate](https://github.com/nenetto/CMakeTemplates/wiki/CMakeTemplates)
+    - [x] [CMakeProject](https://github.com/nenetto/CMakeTemplates/wiki/CMakeTemplates)
+  - [x] [CMakeAll](https://github.com/nenetto/CMakeTemplates/wiki/CMakeTemplates)
 
 
 ##Tutorial
