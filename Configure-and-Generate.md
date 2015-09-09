@@ -17,14 +17,18 @@ The normal way of work with a CMake-based project consist on Configure and Gener
 
 ![CMake Window](https://github.com/nenetto/CMakeTemplates/blob/master/Documentation/CMakeUse/2.jpg)
 - [x] Select the `IDE/Platform` that you will use for compilation, for example `VS2013`
+
 ![CMake Window](https://github.com/nenetto/CMakeTemplates/blob/master/Documentation/CMakeUse/4.jpg)
 - [x] Change or modify the options into CMake panel as you like or as tutorial for installation tells you to do it if you are generating an open-source project from other user
+
 ![CMake Window](https://github.com/nenetto/CMakeTemplates/blob/master/Documentation/CMakeUse/3.jpg)
 - [x] Click `Configure` button again
 ![CMake Window](https://github.com/nenetto/CMakeTemplates/blob/master/Documentation/CMakeUse/6.jpg)
 
 ## Generate
 - [x] When you finish without errors the CMake `Configure` step, click on `Generate` to create your IDE files
+
 ![CMake Window](https://github.com/nenetto/CMakeTemplates/blob/master/Documentation/CMakeUse/7.jpg)
 - [x] Open your IDE and start working! 
+
 ![CMake Window](https://github.com/nenetto/CMakeTemplates/blob/master/Documentation/CMakeUse/IDEOpen.jpg)
