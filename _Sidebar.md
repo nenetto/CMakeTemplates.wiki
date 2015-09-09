@@ -13,9 +13,9 @@
 
 ##Tutorial
 - [ ] **Introduction**
+  - [ ] [Create SuperBuild](https://github.com/nenetto/CMakeTemplates/wiki/CreateSuperBuild)
   - [ ] [Create Executable](https://github.com/nenetto/CMakeTemplates/wiki/)
   - [ ] [Create Library](https://github.com/nenetto/CMakeTemplates/wiki/)
-  - [ ] [Create SuperBuild](https://github.com/nenetto/CMakeTemplates/wiki/)
   - [ ] [Add documentation to my project using [Doxygen](www.doxygen.org)](https://github.com/nenetto/CMakeTemplates/wiki/)
 - [ ] **More tasks**
   - [ ] [Adding external projects](https://github.com/nenetto/CMakeTemplates/wiki/)
