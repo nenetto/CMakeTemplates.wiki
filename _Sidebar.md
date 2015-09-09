@@ -13,7 +13,7 @@
 ##Tutorial
 - [ ] **Introduction**
   - [x] [Create SuperBuild](https://github.com/nenetto/CMakeTemplates/wiki/Create-SuperBuild)
-  - [ ] [Create Executable](https://github.com/nenetto/CMakeTemplates/wiki/Create-Executable)
+  - [x] [Create Executable](https://github.com/nenetto/CMakeTemplates/wiki/Create-Executable)
   - [ ] [Create Library](https://github.com/nenetto/CMakeTemplates/wiki/Create-Library)
   - [ ] [Add documentation to my project using [Doxygen](www.doxygen.org)](https://github.com/nenetto/CMakeTemplates/wiki/Create-Library)(https://github.com/nenetto/CMakeTemplates/wiki/Add-documentation)
 - [ ] **More tasks**
