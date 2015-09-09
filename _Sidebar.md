@@ -3,8 +3,8 @@
 - [ ] Configure and Generate
 - [ ] Compile
 
-#CMakeTemplate
-- [x] [Structure](https://github.com/nenetto/CMakeTemplates/wiki/Structure)
+#[CMakeTemplates](https://github.com/nenetto/CMakeTemplates/wiki/CMakeTemplates)
+- [x] Structure
   - [ ] SuperBuild CMakeLists.txt
   - [ ] CMakeProject
     - [ ] Executable CMakeLists.txt
