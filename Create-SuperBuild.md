@@ -72,10 +72,9 @@ https://github.com/{YOUR USER NAME HERE}/MyAwesomeSuperBuild
 
 - [x] Now, your repository is created, let's do the first commit with your `MyAwesomeSuperBuild` project.
   - [x] Copy all the contents on MyAwesomeSuperBuild into local folder that you created for the repository
+  - [x] Your local folder or local repository should keep at this step like this
 
 ![LocalEnd](https://github.com/nenetto/CMakeTemplates/blob/master/Documentation/CMakeUse/LocalRepositoryEND.jpg) 
-
-  - [x] Your local folder or local repository should keep at this step like this
 
 - [x] Now, let's do the first commit and save the changes into the repository online. Go to SmartGit and double click in your project name `MyAwesomeSuperBuild`. Click on **Commit** button and in the open window select all files for the commit.
 
@@ -86,7 +85,6 @@ https://github.com/{YOUR USER NAME HERE}/MyAwesomeSuperBuild
 ![Commit2](https://github.com/nenetto/CMakeTemplates/blob/master/Documentation/CMakeUse/SmartGitCloneFirstCommit2.jpg)
 
 Now you can start working in your computer with your SuperBuild project. Just add new libraries, new dependencies, new executables, commit them and push to your remote repository so others could use it in their projects! :smile: 
-
 
 
 
