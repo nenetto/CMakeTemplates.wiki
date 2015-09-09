@@ -5,11 +5,9 @@
 
 #[CMakeTemplates](https://github.com/nenetto/CMakeTemplates/wiki/CMakeTemplates)
 - [x] Structure
-  - [ ] SuperBuild CMakeLists.txt
-  - [ ] CMakeProject
-    - [ ] Executable CMakeLists.txt
-    - [ ] Library CMakeLists.txt
-- [ ] CMakeAll
+  - [x] CMakeSuperBuildTemplate
+  - [x] CMakeProject
+- [x] CMakeAll
 
 
 #Tutorial
