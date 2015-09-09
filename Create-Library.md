@@ -1,5 +1,6 @@
 This tutorial explain how to create a CMake structure similar to [CMake tutorials](http://www.cmake.org/cmake-tutorial/) but using **CMakeTemplates**. 
 
+
 **IMPORTANT**: This tutorial is exactly the same as [executable tutorial](https://github.com/nenetto/CMakeTemplates/wiki/Create-Executable), so images are the same. Just change `Executable` word by `Library`
 
 ## Starting point
