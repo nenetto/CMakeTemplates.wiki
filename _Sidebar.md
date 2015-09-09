@@ -4,7 +4,7 @@
 - [ ] Compile
 
 #CMakeTemplate
-- [+] [Structure](https://github.com/nenetto/CMakeTemplates/wiki/Structure)
+- [-] [Structure](https://github.com/nenetto/CMakeTemplates/wiki/Structure)
   - [ ] SuperBuild CMakeLists.txt
   - [ ] CMakeProject
     - [ ] Executable CMakeLists.txt
