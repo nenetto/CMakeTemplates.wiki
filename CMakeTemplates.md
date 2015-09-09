@@ -1,4 +1,4 @@
-#CMakeTemplate
+#CMakeTemplates
 - [x] [Structure](#Structure)
   - [ ] SuperBuild CMakeLists.txt
   - [ ] CMakeProject
