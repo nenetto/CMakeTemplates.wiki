@@ -11,7 +11,7 @@
 
 
 ##Tutorial
-- [ ] **Introduction**
+- [x] **Introduction**
   - [x] [Create SuperBuild](https://github.com/nenetto/CMakeTemplates/wiki/Create-SuperBuild)
   - [x] [Create Executable](https://github.com/nenetto/CMakeTemplates/wiki/Create-Executable)
   - [x] [Create Library](https://github.com/nenetto/CMakeTemplates/wiki/Create-Library)
