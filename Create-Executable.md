@@ -30,3 +30,6 @@ Now you created successfully your first project for an executable. We need to do
 MyAwesomeSuperBuild\MyAwesomeFirstExecutable\CMake
 ``` 
 - [x] Here, copy the file `TemplateCreator-internal.cmake` to your `Projects` folder but change the name for your Executable's: `MyAwesomeSuperBuild\MyAwesomeFirstExecutable\CMake\TemplateCreator-internal.cmake` to `MyAwesomeSuperBuild\Projectx\MyAwesomeFirstExecutable.cmake`. This tells to your SuperBuild that the project exists and the source is in the `MyAwesomeFirstExecutable` folder
+
+Now you can start working. The template has a main function and some example functions. Uses the public header and the cpp for develop your own executable. If you want to add new header files or source (c/cpp) files, do it inside your source folder `MyAwesomeFirstExecutable/inc` and `MyAwesomeFirstExecutable/src`
+
