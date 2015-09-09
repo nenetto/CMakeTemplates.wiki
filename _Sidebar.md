@@ -24,7 +24,7 @@
   - [ ] Create and use a **patch** for an external repository
   - [ ] Modify **Config.h**
   - [ ] Installing files during compilation with my project
-  - [ ] CMAKE_DEBUG_FLAG: How to use it
+  - [ ] CMAKE_DEBUG_FLAG  How to use it
 
 
 
