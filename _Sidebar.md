@@ -3,7 +3,6 @@
 ##Basics
 - [x] [Introduction to CMake](https://github.com/nenetto/CMakeTemplates/wiki/Introduction-to-CMake)
 - [x] [Configure and Generate](https://github.com/nenetto/CMakeTemplates/wiki/Configure-and-Generate)
-- [ ] [Compile](https://github.com/nenetto/CMakeTemplates/wiki/Compile)
 - [ ] [CMakeTemplates](https://github.com/nenetto/CMakeTemplates/wiki/CMakeTemplates)
   - [x] [Structure](https://github.com/nenetto/CMakeTemplates/wiki/CMakeTemplates)
     - [x] [SuperBuildTemplate](https://github.com/nenetto/CMakeTemplates/wiki/CMakeTemplates)
