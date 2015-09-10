@@ -1,8 +1,4 @@
 #CMakeTemplates
-- [x] [Structure](#Structure)
-  - [x] [CMakeSuperBuildTemplate](#CMakeSuperBuildTemplate)
-  - [x] [CMakeProject](#CMakeProject)
-- [x] [CMakeAll](#CMakeAll)
 
 ## Structure
 The CMakeTemplates repository contain two folders: 
