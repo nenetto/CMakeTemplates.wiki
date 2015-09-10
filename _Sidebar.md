@@ -16,12 +16,12 @@
   - [x] [Create Executable](https://github.com/nenetto/CMakeTemplates/wiki/Create-Executable)
   - [x] [Create Library](https://github.com/nenetto/CMakeTemplates/wiki/Create-Library)
   - [x] [Add documentation to my project using Doxygen](https://github.com/nenetto/CMakeTemplates/wiki/Add-documentation)
-- [ ] **More tasks**
+- [x] **More tasks**
   - [x] [Adding external projects](https://github.com/nenetto/CMakeTemplates/wiki/Adding-external-projects)
   - [x] [Create and use a **patch** for an external repository](https://github.com/nenetto/CMakeTemplates/wiki/Create-patch)
   - [x] [Modify **Config.h**](https://github.com/nenetto/CMakeTemplates/wiki/Modify-Config)
   - [x] [Installing files during compilation with my project](https://github.com/nenetto/CMakeTemplates/wiki/Installing-files)
-  - [ ] [CMAKE_DEBUG_FLAG  How to use it](https://github.com/nenetto/CMakeTemplates/wiki/Cmake-FLAG)
+  - [x] [CMAKE_DEBUG_FLAG  How to use it](https://github.com/nenetto/CMakeTemplates/wiki/Cmake-FLAG)
 
 
 
