@@ -19,7 +19,7 @@
 - [ ] **More tasks**
   - [x] [Adding external projects](https://github.com/nenetto/CMakeTemplates/wiki/Adding-external-projects)
   - [ ] [Creating FindProject.cmake file for external projects](https://github.com/nenetto/CMakeTemplates/wiki/Creating-Find)
-  - [ ] [Create and use a **patch** for an external repository](https://github.com/nenetto/CMakeTemplates/wiki/Create-path)
+  - [ ] [Create and use a **patch** for an external repository](https://github.com/nenetto/CMakeTemplates/wiki/Create-patch)
   - [ ] [Modify **Config.h**](https://github.com/nenetto/CMakeTemplates/wiki/Modify-Config)
   - [ ] [Installing files during compilation with my project](https://github.com/nenetto/CMakeTemplates/wiki/Installing-files)
   - [ ] [CMAKE_DEBUG_FLAG  How to use it](https://github.com/nenetto/CMakeTemplates/wiki/Cmake-FLAG)
