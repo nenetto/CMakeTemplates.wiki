@@ -18,7 +18,6 @@
   - [x] [Add documentation to my project using Doxygen](https://github.com/nenetto/CMakeTemplates/wiki/Add-documentation)
 - [ ] **More tasks**
   - [x] [Adding external projects](https://github.com/nenetto/CMakeTemplates/wiki/Adding-external-projects)
-  - [ ] [Creating FindProject.cmake file for external projects](https://github.com/nenetto/CMakeTemplates/wiki/Creating-Find)
   - [x] [Create and use a **patch** for an external repository](https://github.com/nenetto/CMakeTemplates/wiki/Create-patch)
   - [x] [Modify **Config.h**](https://github.com/nenetto/CMakeTemplates/wiki/Modify-Config)
   - [x] [Installing files during compilation with my project](https://github.com/nenetto/CMakeTemplates/wiki/Installing-files)
