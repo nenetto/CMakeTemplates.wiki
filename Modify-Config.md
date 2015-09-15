@@ -51,7 +51,7 @@ Now, we can add a global variable to `Config.h.in`
 #define NumberOfIterations ${PROJECT_NAME}_MY_NUMBER_OF_ITERATIONS
 ``` 
 
-Imagin that your Project is called `MyAlgorithm` and version is 2.4. The nubmer of iteration was set to 500 during configure in CMake. Now, CMake will generate a `Config.h` like this
+Imagin that your Project is called `MyAlgorithm` and version is 2.4. The number of iterations was set to 500 during configure in CMake. Now, CMake will generate a `Config.h` like this
 
 ```C++
 // This file is created in configuration time
