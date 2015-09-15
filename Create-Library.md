@@ -32,6 +32,6 @@ Now you created successfully your first project for an Library. We need to do so
 ```
 MyAwesomeSuperBuild\MyAwesomeFirstLibrary\CMake
 ``` 
-- [x] Here, copy the file `TemplateCreator-internal.cmake` to your `Projects` folder but change the name for your Library's: `MyAwesomeSuperBuild\MyAwesomeFirstLibrary\CMake\TemplateCreator-internal.cmake` to `MyAwesomeSuperBuild\Project\MyAwesomeFirstLibrary.cmake`. This tells to your SuperBuild that the project exists and the source is in the `MyAwesomeFirstLibrary` folder
+- [x] Here, copy the file `TemplateCreator-internal.cmake` to your `Projects` folder but change the name for your Library's: `MyAwesomeSuperBuild\MyAwesomeFirstLibrary\CMake\TemplateCreator-internal.cmake` to `MyAwesomeSuperBuild\Projects\MyAwesomeFirstLibrary.cmake`. This tells to your SuperBuild that the project exists and the source is in the `MyAwesomeFirstLibrary` folder
 
 Now you can start working. The template has a main function and some example functions. Uses the public header and the cpp for develop your own Library. If you want to add new header files or source (c/cpp) files, do it inside your source folder `MyAwesomeFirstLibrary/inc` and `MyAwesomeFirstLibrary/src`
