@@ -1,6 +1,6 @@
-#Content Index
+# Content Index
 
-##Basics
+## Basics
 - [x] [Introduction to CMake](https://github.com/nenetto/CMakeTemplates/wiki/Introduction-to-CMake)
 - [x] [Configure and Generate](https://github.com/nenetto/CMakeTemplates/wiki/Configure-and-Generate)
 - [x] [CMakeTemplates](https://github.com/nenetto/CMakeTemplates/wiki/CMakeTemplates)
